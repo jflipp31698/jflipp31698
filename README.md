@@ -1,16 +1,20 @@
-# Hi, I'm Jayden Flipp 👋
+# Hi, I'm Jayden Flipp Connolly👋
 
 **Full-Stack Software Engineer**
 
-I build reliable, user-focused web applications and software systems. Over the years I've worked across countless languages, frameworks, and technologies—adapting quickly to whatever stack a project demands.
+Full-stack software engineer with 4+ years of production experience building customer-facing web apps, cross-platform Electron desktop tools, and scalable AWS infrastructure.
 
 🌐 **Website:** [www.jaydenflipp.com](https://www.jaydenflipp.com)
 
 ---
 
-### Core Stack
-- **Frontend:** TypeScript, JavaScript (ES6+), React, Vite, HTML5, CSS3
-- **Backend & Tooling:** Node.js, REST APIs, Git, GitHub Actions, Vitest
+### Tech Stack
+- **Languages:** JavaScript/TypeScript, Python, Java, HTML5, CSS3, SQL/T-SQL, C++
+- **Libraries/Frameworks:** Node.js, Vite, Vue.js, React.js, SASS/SCSS
+- **Development Tools:** VSCode, Git/Github, Agentic Workflow Tools, Postman, Jira
+- **Other:** AWS (Elastic Beanstalk, EC2, S3, RDS, IAM, Cloudfront, Cloudwatch, Route 53, API Gateway)
+
+
 
 ### Featured Public Repositories
 - **[follow-the-queen](https://github.com/jflipp31698/follow-the-queen)** — Interactive card game built with TypeScript, Vite, and Vitest
