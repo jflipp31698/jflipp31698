@@ -1,9 +1,18 @@
-- 👋 Hi, I’m @jflipp31698
-- 👀 I’m interested in Software Engineering
-- 🌱 I’m currently learning UE5
-- 📫 How to reach me : email me at jayden31698@gmail.com
+# Hi, I'm Jayden Flipp 👋
 
-<!---
-jflipp31698/jflipp31698 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Full-Stack Software Engineer**
+
+I build reliable, user-focused web applications and software systems. Over the years I've worked across countless languages, frameworks, and technologies—adapting quickly to whatever stack a project demands.
+
+🌐 **Website:** [www.jaydenflipp.com](https://www.jaydenflipp.com)
+
+---
+
+### Core Stack
+- **Frontend:** TypeScript, JavaScript (ES6+), React, Vite, HTML5, CSS3
+- **Backend & Tooling:** Node.js, REST APIs, Git, GitHub Actions, Vitest
+
+### Featured Public Repositories
+- **[follow-the-queen](https://github.com/jflipp31698/follow-the-queen)** — Interactive card game built with TypeScript, Vite, and Vitest
+- **[jayden.github.io](https://github.com/jflipp31698/jayden.github.io)** — Personal portfolio & resume site ([www.jaydenflipp.com](https://www.jaydenflipp.com))
+- **[task-app](https://github.com/jflipp31698/task-app)** — Task manager web application built with React
